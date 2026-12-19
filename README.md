@@ -1,5 +1,12 @@
 # Tello Drone Controller
 
+<a href="./src/main/java/ComandoRede.java">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./tello-still.svg">
+    <img src="./tello.svg" alt="Tello quadcopter with counter-rotating propellers. Open the Java UDP client.">
+  </picture>
+</a>
+
 Java application for controlling a DJI Tello drone over Wi-Fi using an object-oriented architecture that separates device state, movement commands and network communication.
 
 ## Overview

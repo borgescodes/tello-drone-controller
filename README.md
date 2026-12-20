@@ -1,5 +1,3 @@
-# Tello Drone Controller
-
 <a href="./src/main/java/ComandoRede.java">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./tello-still.svg">
